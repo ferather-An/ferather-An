@@ -1,25 +1,79 @@
 <p align="center"><a href="./README.md">Português</a> &nbsp;·&nbsp; <a href="./README.en.md">English</a> &nbsp;·&nbsp; <strong>Español</strong></p>
 
-<h1 align="center">André Phillipe dos Santos Batista</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=1400&amp;color=329C78&amp;center=true&amp;vCenter=true&amp;width=490&amp;height=42&amp;lines=Ciencia+de+datos+ambientales;Hidrolog%C3%ADa+y+an%C3%A1lisis+geoespacial;Desarrollo+de+software" alt="Ciencia de datos ambientales · Hidrología y análisis geoespacial · Desarrollo de software" width="490" />
+<img src="./assets/es.svg" width="100%" alt="André Phillipe · TerraSync · GIS"/>
 </p>
 
 <p align="center">
-  <strong>Fundador de <a href="https://terrasync.eco.br/">TerraSync</a></strong><br />
-  Desarrollador sénior en <a href="https://veramei.com.br/">VeraMEI</a><br />
-  Desarrollador de la plataforma y la infraestructura de <a href="https://rioaguaslimpas.eco.br/">Rio Águas Limpas</a><br />
-  Pasante en AGEVAP desde septiembre de 2026
+<a href="https://www.linkedin.com/in/andr%C3%A9-phillipe-152a33196"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"/></a> <a href="https://github.com/ferather-An"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-182632?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a> <a href="mailto:andre.phillipe280@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-be4135?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/></a> <img alt="Views" src="https://komarev.com/ghpvc/?username=ferather-An&amp;style=for-the-badge&amp;color=23795e&amp;label=VISITAS"/>
 </p>
 
 <p align="center">
-  <a href="https://terrasync.eco.br/">terrasync.eco.br</a> ·
-  <a href="https://www.linkedin.com/in/andr%C3%A9-phillipe-152a33196">LinkedIn</a> ·
-  <a href="mailto:andre.phillipe280@gmail.com">andre.phillipe280@gmail.com</a>
+🌱 <strong>Fundador de <a href="https://terrasync.eco.br/">TerraSync</a></strong><br />
+💻 Desarrollador sénior en <a href="https://veramei.com.br/">VeraMEI</a><br />
+🌊 Desarrollador de la plataforma y la infraestructura de <a href="https://rioaguaslimpas.eco.br/">Rio Águas Limpas</a><br />
+💧 Pasante en AGEVAP desde septiembre de 2026
 </p>
+
+## 👋 Sobre mí
 
 Soy analista ambiental, científico de datos y desarrollador de software en Volta Redonda, Brasil. Uso Python, R y datos geográficos para investigar **qué caudal tendrá un río** y **qué especies se han registrado en una región**.
+
+```python
+andre = {
+    "name": "André Phillipe dos Santos Batista",
+    "location": "Volta Redonda, RJ 🇧🇷",
+    "focus": ["Machine Learning", "GIS", "IoT", "Biodiversity"],
+    "learning": ["Deep Learning", "Software Architecture"]
+}
+```
+
+## 🛠️ Tecnologías y herramientas
+
+<p align="center">
+<b>Lenguajes</b><br/><br/>
+<img alt="Python" src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge&amp;logo=python&amp;logoColor=white"/>
+<img alt="R" src="https://img.shields.io/badge/R-276dc3?style=for-the-badge&amp;logo=r&amp;logoColor=white"/>
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white"/>
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-9c7400?style=for-the-badge&amp;logo=javascript&amp;logoColor=white"/>
+<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599c?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white"/>
+<img alt="Java" src="https://img.shields.io/badge/Java-c65614?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white"/>
+<img alt="C#" src="https://img.shields.io/badge/C%23-753990?style=for-the-badge"/>
+</p>
+
+<p align="center">
+<b>Datos y mapas</b><br/><br/>
+<img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-e76011?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white"/>
+<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-ba5608?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white"/>
+<img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white"/>
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-18577e?style=for-the-badge&amp;logo=numpy&amp;logoColor=white"/>
+<img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-967507?style=for-the-badge"/>
+<img alt="QGIS" src="https://img.shields.io/badge/QGIS-568329?style=for-the-badge&amp;logo=qgis&amp;logoColor=white"/>
+<img alt="ArcGIS" src="https://img.shields.io/badge/ArcGIS-14749b?style=for-the-badge"/>
+</p>
+
+<p align="center">
+<b>Web y bases de datos</b><br/><br/>
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-d04822?style=for-the-badge&amp;logo=html5&amp;logoColor=white"/>
+<img alt="CSS3" src="https://img.shields.io/badge/CSS3-166aba?style=for-the-badge&amp;logo=css&amp;logoColor=white"/>
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-41658a?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white"/>
+<img alt="PostGIS" src="https://img.shields.io/badge/PostGIS-307678?style=for-the-badge"/>
+<img alt="Supabase" src="https://img.shields.io/badge/Supabase-148159?style=for-the-badge&amp;logo=supabase&amp;logoColor=white"/>
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-16698a?style=for-the-badge&amp;logo=mysql&amp;logoColor=white"/>
+<img alt="Firebase" src="https://img.shields.io/badge/Firebase-c65011?style=for-the-badge&amp;logo=firebase&amp;logoColor=white"/>
+<img alt="SQLite" src="https://img.shields.io/badge/SQLite-003b57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white"/>
+</p>
+
+<p align="center">
+<b>Infraestructura y herramientas</b><br/><br/>
+<img alt="AWS EC2" src="https://img.shields.io/badge/AWS%20EC2-26364d?style=for-the-badge"/>
+<img alt="Docker" src="https://img.shields.io/badge/Docker-136bd4?style=for-the-badge&amp;logo=docker&amp;logoColor=white"/>
+<img alt="MQTT" src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&amp;logo=mqtt&amp;logoColor=white"/>
+<img alt="Git" src="https://img.shields.io/badge/Git-e74929?style=for-the-badge&amp;logo=git&amp;logoColor=white"/>
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/>
+<img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007acc?style=for-the-badge"/>
+<img alt="PyQt5" src="https://img.shields.io/badge/PyQt5-268454?style=for-the-badge&amp;logo=qt&amp;logoColor=white"/>
+</p>
 
 ## 🌱 TerraSync
 
@@ -55,27 +109,23 @@ Colaboración entre Azevedo Consultoria Ambiental e Energética y Nascente Solu�
 
 Actualmente estudio aprendizaje profundo y arquitectura de sistemas.
 
-<details>
-<summary><strong>Tecnologías y herramientas</strong></summary>
+## 📊 Estadísticas de GitHub
 
-| Área | Herramientas |
-| --- | --- |
-| Datos y aprendizaje automático | Python, R, pandas, NumPy, scikit-learn, TensorFlow, Power BI |
-| GIS | QGIS, ArcGIS, PostGIS |
-| Web & APIs | TypeScript, JavaScript, HTML, CSS, REST |
-| Bases de datos | PostgreSQL, MySQL, SQLite, Supabase, Firebase |
-| Infraestructura e IoT | Docker, AWS EC2, MQTT |
-| Otros lenguajes y herramientas | C++, Java, C#, PyQt5, Git, GitHub, VS Code |
+<p align="center">
+<img width="54%" src="./assets/stats.svg" alt="GitHub stats"/> <img width="44%" src="./assets/langs.svg" alt="Top languages"/><br/>
+<img width="66%" src="https://streak-stats.demolab.com/?user=ferather-An&amp;theme=merko&amp;hide_border=true&amp;locale=es"/>
+</p>
 
-</details>
+## 🌿 Contribuciones
 
-<details>
-<summary><strong>Actividad en GitHub</strong></summary>
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg"/>
+<img width="100%" src="./assets/snake.svg" alt="GitHub contribution snake"/>
+</picture>
+</p>
 
-[ferather-An](https://github.com/ferather-An) · [Repositorios](https://github.com/ferather-An?tab=repositories)
+<p align="center">
+<i>La tecnología más poderosa es la que está al servicio de la vida.</i> 🌱<br/><br/><a href="https://www.linkedin.com/in/andr%C3%A9-phillipe-152a33196"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"/></a> <a href="https://github.com/ferather-An"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-182632?style=for-the-badge&amp;logo=github&amp;logoColor=white"/></a> <a href="mailto:andre.phillipe280@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-be4135?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/></a>
+</p>
 
-![Contribuciones](https://streak-stats.demolab.com/?user=ferather-An&theme=merko&hide_border=true&locale=es)
-
-![Visitas al perfil](https://komarev.com/ghpvc/?username=ferather-An&color=26765f&style=flat-square&label=Visitas)
-
-</details>
